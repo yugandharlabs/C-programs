@@ -1,3 +1,5 @@
+//Basic Banking Application using C program
+
 #include <stdio.h>
 
 double balance = 8000;
